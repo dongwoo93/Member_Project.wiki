@@ -1,5 +1,5 @@
 ===회원정보===
-테이블 명 : TWOJO
+테이블 명 : MEMBERS2
 id varchar(20) primary key,
 pw varchar(20) not null,
 name varchar(20) not null,
